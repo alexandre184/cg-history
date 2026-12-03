@@ -1,4 +1,4 @@
-score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=188|time=2026-12-01T22:01:00
+score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=188|time=2026-12-03T03:14:49
 100.0,50.0,Javascript,1794445228154,3235897,Zylo,PL,25779784253696,
 100.0,50.0,Javascript,1794691072998,4618693,cedricdd,FR,85418008807758,
 100.0,56.0,Javascript,1792235731281,4438505,Eric_[EGU],FR,158681623409347,
@@ -31,6 +31,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,126.0,Javascript,1698406666378,953094,Witman,PL,1798239809031,
 100.0,127.0,Javascript,1686603405040,3502478,tachan,JP,,
 100.0,128.0,Javascript,1681847087562,3647844,rc95401,US,39486169555819,
+100.0,128.0,Javascript,1796223955252,7628637,ArturBieniek,PL,170377704596339,
 100.0,129.0,Javascript,1787841660247,1527403,Di_Masta,BG,5689020242575,
 100.0,132.0,Javascript,1681557036172,1353795,TheCrucial,PL,18581166493021,
 100.0,133.0,Javascript,1680815843423,4966586,Rohydre,FR,,
@@ -88,8 +89,8 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,395.0,Javascript,1759131568661,1179950,KAKAROT_MPL,US,159019526484654,
 100.0,408.0,Javascript,1680175120014,4454560,ssgilfoyle,MA,86892542002222,
 100.0,443.0,Javascript,1680174990005,5358130,,TN,,
-100.0,443.0,Javascript,1680175000005,4823939,MickyAxtin,TN,,
 100.0,443.0,Javascript,1680175000005,5295724,,CO,,
+100.0,443.0,Javascript,1680175000005,4823939,MickyAxtin,TN,,
 100.0,448.0,Javascript,1680175110006,4119534,owloff,IE,,
 100.0,467.0,Javascript,1680175370006,4085274,JeZzElLutin,FR,54795484589960,
 100.0,471.0,Javascript,1725624374801,6260685,kitarotao,TH,128685509012395,
@@ -140,7 +141,6 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,758.0,Javascript,1680175170008,1675046,Gerard_Menjouie,KP,8256814776330,
 100.0,784.0,Javascript,1680175000005,5358390,,TN,,
 100.0,810.0,Javascript,1680175190006,4527654,Jesus_Script,FR,94628368545719,
-100.0,813.0,Javascript,1795207449438,7628637,ArturBieniek,PL,170377704596339,
 100.0,817.0,Javascript,1680810637398,3354337,Westicles,CX,79146641399080,
 100.0,820.0,Javascript,1680175060003,4991875,Maybe1019,CA,95433427215268,
 100.0,820.0,Javascript,1680175120014,985548,shulneos,ES,4784693594412,

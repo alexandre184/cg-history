@@ -1,4 +1,4 @@
-score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=2132|time=2026-12-03T03:14:49
+score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=2134|time=2026-12-04T04:52:17
 100.0,64.0,Javascript,1790978436805,1193679,Icebox,DE,169325724689360,
 100.0,64.0,Javascript,1794335156179,4618693,cedricdd,FR,85418008807758,
 100.0,69.0,Javascript,1795291412388,3235897,Zylo,PL,25779784253696,
@@ -136,6 +136,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,121.0,Javascript,1499884474699,1383636,atsikov,LV,8154551476699,
 100.0,121.0,Javascript,1590749627098,1701936,Chatterton,FR,9000293426040,
 100.0,121.0,Javascript,1613961688212,762642,Wonyoung,KR,4963742317694,
+100.0,121.0,Javascript,1796312170478,3526150,Miek93,SE,170428022328753,
 100.0,122.0,Javascript,1474059353555,1530199,DarkDefender,LV,5782383455241,
 100.0,122.0,Javascript,1580319278896,3162821,Discourage,KZ,169401545855016,
 100.0,122.0,Javascript,1616889281300,1019883,Pedromdrp,PT,2315578082196,
@@ -159,7 +160,6 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,125.0,Javascript,1490404028281,1822346,Arcaseus,FR,11392604384339,
 100.0,125.0,Javascript,1510353538112,1838549,orangesnowfox,US,17617755701518,
 100.0,125.0,Javascript,1554890118602,2776033,Karamuto,DE,,
-100.0,125.0,Javascript,1796245823477,3526150,Miek93,SE,170428022328753,
 100.0,126.0,Javascript,1579048391911,826058,niconoe,FR,1722623821631,
 100.0,126.0,Javascript,1605903557256,1425201,JamesPun,ZA,4426071280478,
 100.0,127.0,Javascript,1441034151136,1017155,BadInfluence,AU,,
@@ -511,7 +511,6 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,170.0,Javascript,1753545651892,4335362,Lokmene,DZ,64047186290019,
 100.0,171.0,Javascript,1430294774000,155929,[CG]jupoulton,DE,9399538004630,
 100.0,171.0,Javascript,1457126907449,1250366,Ookami,TR,9293970212210,
-100.0,171.0,Javascript,1472780005435,1171965,.,FR,,
 100.0,171.0,Javascript,1490843484992,1847117,Jabi,PL,12666107256228,
 100.0,171.0,Javascript,1510036848142,1793445,Kr,TH,20573924373807,
 100.0,171.0,Javascript,1558096098689,1382285,Neverever978,AU,28822446519150,
@@ -772,6 +771,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,190.0,Javascript,1746793655417,6613269,kosynus,FR,143644783736899,
 100.0,190.0,Javascript,1754814328287,2063592,Gbaud,FR,44607323321167,
 100.0,190.0,Javascript,1777050915978,199887,Sanpas,FR,130219488482419,
+100.0,190.0,Javascript,1796302648641,6348804,MooN_79,FR,,
 100.0,191.0,Javascript,1444527477584,348552,Paradox,CA,16629535987834,
 100.0,191.0,Javascript,1447442517750,1021391,MkWTF,UG,2707897891356,
 100.0,191.0,Javascript,1470609336268,1495879,idspispopd,CH,124879223074423,

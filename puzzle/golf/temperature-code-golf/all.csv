@@ -1,4 +1,4 @@
-score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=1000|time=2026-12-04T04:52:17
+score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=1000|time=2026-12-05T12:44:35
 100.0,29.0,Perl,1583420340367,1537792,AsaiYusuke,US,41785380851985,
 100.0,29.0,Perl,1586307156373,334009,abouvier,FR,4681436111242,
 100.0,29.0,Perl,1688507097675,2315623,Lydxn,CA,,
@@ -238,6 +238,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,46.0,Ruby,1795238384636,7658258,mbfCasper,US,170109100233027,
 100.0,46.0,Ruby,1795423205147,765200,FrancoisB,US,168501343683625,
 100.0,46.0,Ruby,1795809621685,7691091,Omega-8,CI,171420140393103,
+100.0,46.0,Perl,1796361518829,1455753,Lysk,US,4970026385060,
 100.0,47.0,Ruby,1455283607952,1186273,knacky,FR,,
 100.0,47.0,Ruby,1457337700528,1038830,rubicon,PL,2504386701540,
 100.0,47.0,Perl,1458219451039,1296449,loveCoding,BE,3638627508334,
@@ -652,6 +653,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,51.0,Ruby,1794428694062,7679945,yzavoloka,UA,170782006497773,
 100.0,51.0,Ruby,1794471146285,6597861,erikr,SI,170846705326353,
 100.0,51.0,Ruby,1795606929311,7677845,Ron2xch_o,CI,170653509920071,
+100.0,51.0,Ruby,1796462298200,1999715,Silverio,PL,12674748266674,
 100.0,52.0,Perl,1454675337716,1086214,bor,UA,2314950405832,
 100.0,52.0,Ruby,1454689779491,574656,dmpage,US,1759291406309,
 100.0,52.0,Perl,1459870300144,1176520,coding_duck,PL,3079309856299,
@@ -997,5 +999,3 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,55.0,Python3,1791236447607,1193679,Icebox,DE,169325724689360,
 100.0,55.0,Perl,1794266321221,1153428,tcastanie,FR,120837825126438,
 100.0,55.0,Perl,1794474328424,2241559,eskeln,UA,16149555164631,
-100.0,55.0,Ruby,1796254181392,7689510,Muradzugh,JO,171254848472294,
-100.0,56.0,Ruby,1455890439408,681744,zkilo,FR,,

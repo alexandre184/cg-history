@@ -1,4 +1,4 @@
-score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=1000|time=2026-12-05T12:44:35
+score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=1000|time=2026-12-06T12:42:46
 100.0,32.0,PHP,1791372411209,1193679,Icebox,DE,169325724689360,
 100.0,32.0,PHP,1793722698156,4618693,cedricdd,FR,85418008807758,
 100.0,33.0,Ruby,1791373487971,1193679,Icebox,DE,169325724689360,
@@ -237,6 +237,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,119.0,Clojure,1793381205282,4438505,Eric_[EGU],FR,158681623409347,
 100.0,119.0,Ruby,1794294162731,224325,TidyMaze,FR,2654133392410,
 100.0,119.0,C++,1795766426454,3526150,Miek93,SE,170428022328753,
+100.0,119.0,Ruby,1796478710129,1999715,Silverio,PL,12674748266674,
 100.0,120.0,Swift,1792754104521,3564009,Waffle3z,US,44751789808331,
 100.0,121.0,Python3,1795280393246,1404934,tarriel,AU,168862123280873,
 100.0,122.0,Ruby,1680816206322,4966586,Rohydre,FR,,
@@ -998,4 +999,3 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,729.0,Kotlin,1795426624516,6095592,ZanakaJeanPaul,MG,153403644406506,
 100.0,730.0,C#,1775815450444,1501227,Zweer,IT,135278608023536,
 100.0,731.0,Kotlin,1681512499254,948764,Katie,GB,2150180090592,
-100.0,732.0,Python3,1680169360013,5169756,vani_909,IN,93342365883191,

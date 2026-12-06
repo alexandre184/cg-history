@@ -1,4 +1,4 @@
-league.divisionIndex,score,programmingLanguage,creationTime,agentId,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#multi|count=93|time=2026-12-05T12:44:35
+league.divisionIndex,score,programmingLanguage,creationTime,agentId,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#multi|count=94|time=2026-12-06T12:42:46
 2,29.91,C++,1788734286260,6710922,4597534,RamzaBeoulve,FR,168910387427406,
 2,28.86,Rust,1795414695968,6919034,765200,FrancoisB,US,168501343683625,
 2,28.82,C++,1791606169662,6788011,5377868,YALOKGAR,UA,168519602319720,
@@ -92,3 +92,4 @@ league.divisionIndex,score,programmingLanguage,creationTime,agentId,codingamer.u
 1,20.2,C++,1796426612208,6970808,2968035,DomiKo,PL,159606466137107,
 1,19.11,C++,1794485494083,6875813,954522,gallage,LR,170832181777310,
 1,17.29,C++,1795280358075,6916816,5673409,Not_Deyi,GB,171195141140355,
+0,0.0,Java,1796497604270,6973667,7704571,NovaSniper,IN,,

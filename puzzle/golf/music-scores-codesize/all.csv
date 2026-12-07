@@ -1,4 +1,4 @@
-score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=1000|time=2026-12-06T12:42:46
+score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=1000|time=2026-12-07T14:22:46
 100.0,146.0,Perl,1794451481136,3235897,Zylo,PL,25779784253696,
 100.0,148.0,Perl,1794419786398,4438505,Eric_[EGU],FR,158681623409347,
 100.0,149.0,Perl,1795420036900,765200,FrancoisB,US,168501343683625,
@@ -480,6 +480,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,863.0,C#,1793720352324,5066309,fabianoliver.at,AT,158442828138046,
 100.0,876.0,Kotlin,1793722159505,5066309,fabianoliver.at,AT,158442828138046,
 100.0,877.0,Rust,1763487950209,973040,papyjo,FR,15696776172839,
+100.0,881.0,Python3,1796641900536,6235786,12Yann,CI,137416286182824,
 100.0,886.0,Javascript,1693494451023,1441239,PiDayDev,IT,71707560017158,
 100.0,897.0,Java,1681730970506,4263196,yechielv,IL,87806028604243,
 100.0,898.0,Swift,1793720985963,5066309,fabianoliver.at,AT,158442828138046,
@@ -998,4 +999,3 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,4645.0,C++,1680171890004,3980106,Manoj_Dashpute,IN,,
 100.0,4645.0,C++,1680172000006,3091791,DaniilChizhevskij,RU,77344662575435,
 100.0,4657.0,Java,1737634332500,6456529,JesusR,PH,137410581888381,
-100.0,4661.0,Python3,1680171750005,1129326,CeliTop,FR,45914866433343,

@@ -1,4 +1,4 @@
-score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=6859|time=2026-12-08T14:59:27
+score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=6857|time=2026-12-09T17:27:40
 100.0,57.0,Javascript,1690264997741,4966586,Rohydre,FR,,
 100.0,58.0,Javascript,1796051302125,4618693,cedricdd,FR,85418008807758,
 100.0,59.0,Javascript,1795418922149,765200,FrancoisB,US,168501343683625,
@@ -281,6 +281,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,108.0,Javascript,1711299525029,5943283,GuismoJames,FR,121305049187143,
 100.0,108.0,Javascript,1734573609370,1836756,pepexwell,US,136057304302575,
 100.0,108.0,Javascript,1772224841572,5707062,Uggh,US,,
+100.0,108.0,Javascript,1796817961534,3526150,Miek93,SE,170428022328753,
 100.0,109.0,Javascript,1438881544351,835636,texus,BE,1717372585635,
 100.0,109.0,Javascript,1438951944536,279452,mangoose,TN,,
 100.0,109.0,Javascript,1439800287487,475134,AgathokakologicalBit,RU,60187129917901,
@@ -737,7 +738,6 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,121.0,Javascript,1695591642518,953094,Witman,PL,1798239809031,
 100.0,121.0,Javascript,1749106196039,6277309,SunStrange,RU,,
 100.0,121.0,Javascript,1760791940603,6888139,ZX128K,GB,,
-100.0,121.0,Javascript,1795766330994,3526150,Miek93,SE,170428022328753,
 100.0,122.0,Javascript,1448829007978,1069804,manus,FR,,
 100.0,122.0,Javascript,1471363081197,1512912,RichardZ,DE,9435459461890,
 100.0,122.0,Javascript,1471609073270,1485462,LamSonFei,FR,4992683759913,
@@ -769,7 +769,6 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,123.0,Javascript,1431981577000,920945,Hellhound_XY,GB,,
 100.0,123.0,Javascript,1442090136678,1001192,HugoBaes,BR,2028683070737,
 100.0,123.0,Javascript,1450787763543,435097,IMost,UA,,
-100.0,123.0,Javascript,1463644102461,1363282,Dantevgp,FR,,
 100.0,123.0,Javascript,1483275922853,1765457,iica,JP,,
 100.0,123.0,Javascript,1485418184937,1048208,MikeDawley,US,,
 100.0,123.0,Javascript,1492222220434,1944048,MagicMixer,FR,12135650477535,
@@ -999,3 +998,4 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,130.0,Javascript,1668286478774,3138357,QzL,FR,136030629285379,
 100.0,130.0,Javascript,1692740922353,5204727,brunojob,FR,,
 100.0,130.0,Javascript,1694182691108,4066516,aybod,FR,,
+100.0,130.0,Javascript,1705476222583,399039,psign,FR,127130708638966,

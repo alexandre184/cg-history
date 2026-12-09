@@ -1,4 +1,4 @@
-score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#optim|count=1000|time=2026-12-08T14:59:27
+score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#optim|count=1000|time=2026-12-09T17:27:40
 100.0,153.0,Python3,1793987830287,3523247,alexcercos,ES,36269364412881,
 100.0,153.0,C++,1795318372491,557990,Wazemo,PL,1724224108740,
 100.0,153.0,C++,1795623789446,3235897,Zylo,PL,25779784253696,
@@ -45,6 +45,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,164.0,Python3,1792256262809,3904540,Queuebee,NL,46905060497858,
 100.0,164.0,C++,1792782295733,4641581,hoody7,PL,,
 100.0,164.0,C++,1794553751555,7679945,yzavoloka,UA,170782006497773,
+100.0,164.0,C++,1796811924765,2428416,Theino,US,16767909932722,
 100.0,165.0,Java,1689203325242,1566335,BeardedWhale,SE,36571449875674,
 100.0,165.0,C,1691348838645,4869341,anopse,FR,92347105699348,
 100.0,165.0,Python3,1717788399134,4395739,Andret0701,NO,144316164534873,
@@ -340,6 +341,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,183.0,Rust,1783481204417,7382378,goten_jbz,IT,,
 100.0,183.0,C++,1785980037210,7018813,Ertugrul14,TR,,
 100.0,183.0,C++,1795268389543,5673409,Not_Deyi,GB,171195141140355,
+100.0,183.0,Java,1796750095989,6621591,DiamondGaming82,US,143217248887477,
 100.0,184.0,Python3,1685608957804,337327,Mathurin,DE,,
 100.0,184.0,Python3,1685997797220,2049982,refa,DE,40889681927806,
 100.0,184.0,Python3,1688998036954,631323,herve056,FR,11494731136934,
@@ -997,5 +999,3 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,267.0,TypeScript,1695059712226,1604295,SergeiShirokov,ES,12159441339558,
 100.0,267.0,C#,1702905787762,835281,dvince,FR,15650041337441,
 100.0,267.0,Python3,1755414442246,6308116,CaesarV5,FR,,
-100.0,267.0,C,1790992952180,4976402,Suicouille,BE,,
-100.0,268.0,C#,1688021164645,1505726,Chokearth,FR,107228523279599,

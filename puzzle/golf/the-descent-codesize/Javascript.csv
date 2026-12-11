@@ -1,4 +1,4 @@
-score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=759|time=2026-12-10T19:00:05
+score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=759|time=2026-12-11T20:14:37
 100.0,51.0,Javascript,1790826170219,1193679,Icebox,DE,169325724689360,
 100.0,52.0,Javascript,1792410068415,154806,piwai,FR,1956863959967,
 100.0,52.0,Javascript,1793448817024,6900188,Punio,PL,170310621547435,
@@ -12,6 +12,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,54.0,Javascript,1718309560370,4480655,noppu,CW,,
 100.0,54.0,Javascript,1784819131006,4966586,Rohydre,FR,,
 100.0,54.0,Javascript,1794416739161,3235897,Zylo,PL,25779784253696,
+100.0,54.0,Javascript,1796982456366,765200,FrancoisB,US,168501343683625,
 100.0,55.0,Javascript,1692678027529,4047152,Willard21,US,53068420450889,
 100.0,55.0,Javascript,1719562995110,1675034,francois,FR,15464459859531,
 100.0,55.0,Javascript,1786610450135,3564009,Waffle3z,US,44751789808331,
@@ -19,7 +20,6 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,55.0,Javascript,1792401485343,2536538,Pduhard-,FR,168957208160557,
 100.0,55.0,Javascript,1794399279590,1117121,majidkn,IR,26725785663031,
 100.0,55.0,Javascript,1794494240376,7679945,yzavoloka,UA,170782006497773,
-100.0,55.0,Javascript,1795456162573,765200,FrancoisB,US,168501343683625,
 100.0,56.0,Javascript,1796221617277,7628637,ArturBieniek,PL,170377704596339,
 100.0,57.0,Javascript,1680921870255,2315623,Lydxn,CA,,
 100.0,58.0,Javascript,1681201323410,4341304,Remi.,FR,97662026388574,
@@ -557,8 +557,8 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,683.0,Javascript,1721662636405,6193722,ddZ6ii_,FR,126921762923675,
 100.0,690.0,Javascript,1680168640004,2883499,N4N4_K4Y,,,
 100.0,692.0,Javascript,1680168760020,807882,GFarkas,HU,,
-100.0,696.0,Javascript,1680168510009,4598690,Daftbeat,MX,,
 100.0,696.0,Javascript,1680168510009,5417283,VossPlays,US,,
+100.0,696.0,Javascript,1680168510009,4598690,Daftbeat,MX,,
 100.0,696.0,Javascript,1680168590005,5413579,vic-147,PY,101445521184629,
 100.0,696.0,Javascript,1680168650003,5413859,YakumoKoto,CN,,
 100.0,696.0,Javascript,1680168650003,5413789,Dhxl,PE,,

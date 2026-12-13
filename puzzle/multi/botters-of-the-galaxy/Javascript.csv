@@ -1,5 +1,5 @@
-league.divisionIndex,score,programmingLanguage,creationTime,agentId,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#multi|count=66|time=2026-12-12T19:02:50
-9,24.06,Javascript,1792218075647,6798623,1428921,jBigman,FR,126762707413351,
+league.divisionIndex,score,programmingLanguage,creationTime,agentId,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#multi|count=66|time=2026-12-13T18:34:42
+9,24.0,Javascript,1792218075647,6798623,1428921,jBigman,FR,126762707413351,
 9,16.93,Javascript,1531831331148,1955827,2489304,Yawp,FR,,
 9,16.76,Javascript,1523470730956,1769753,416762,Khao,CA,2035557596161,
 9,16.68,Javascript,1525523040021,1843186,1743344,ush189,DE,9680328817159,
@@ -31,8 +31,8 @@ league.divisionIndex,score,programmingLanguage,creationTime,agentId,codingamer.u
 6,8.39,Javascript,1541457649299,2119708,2685790,Laws,US,,
 6,7.58,Javascript,1614959510268,3450889,1787026,xurei,BE,10364774608887,
 5,-4.87,Javascript,1569685779496,2503122,3486079,DerSlack,DE,34185781650059,
-4,3.08,Javascript,1635153944318,3874078,4316297,IroncladDev,US,148502585942357,
-4,2.6,Javascript,1521848550141,1744489,1469131,incepator,FR,,
+4,3.21,Javascript,1635153944318,3874078,4316297,IroncladDev,US,148502585942357,
+4,2.81,Javascript,1521848550141,1744489,1469131,incepator,FR,,
 3,17.01,Javascript,1647684232562,4038417,4768303,YaRi78,FI,,
 3,16.68,Javascript,1543156024385,2139534,2829104,Nikita_Kozub,RU,,
 3,15.57,Javascript,1577741727320,2637145,3187336,C6PO,FR,25489077903191,
@@ -46,7 +46,7 @@ league.divisionIndex,score,programmingLanguage,creationTime,agentId,codingamer.u
 3,11.46,Javascript,1668086690227,4521593,2936179,bobmcaleavey,US,,
 3,11.21,Javascript,1524097609719,1778367,2300507,kmaitski,US,15524335654756,
 3,11.18,Javascript,1528313555194,1876930,2012586,ShOoRi,FR,,
-3,11.02,Javascript,1522743513099,1757529,2513259,max30272,TW,,
+3,10.99,Javascript,1522743513099,1757529,2513259,max30272,TW,,
 3,10.99,Javascript,1521813753135,1743406,1048882,Ogee,HU,,
 3,10.87,Javascript,1521843135304,1744386,1449025,Renegade,US,4618347131788,
 3,9.55,Javascript,1699394422223,5099704,1441239,PiDayDev,IT,71707560017158,

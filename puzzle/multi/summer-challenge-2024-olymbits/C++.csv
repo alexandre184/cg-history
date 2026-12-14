@@ -1,4 +1,4 @@
-league.divisionIndex,score,programmingLanguage,creationTime,agentId,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#multi|count=1000|time=2026-12-13T18:34:42
+league.divisionIndex,score,programmingLanguage,creationTime,agentId,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#multi|count=1000|time=2026-12-14T20:08:09
 5,35.69,C++,1796724962832,6985063,7671791,Yizhi1026,US,170482469760113,
 5,35.12,C++,1737369824193,5756250,3348388,bowwowforeach,JP,60374424199081,
 5,34.47,C++,1795503229006,6921432,4741922,laconic_pixel,RO,105402247722820,
@@ -63,7 +63,6 @@ league.divisionIndex,score,programmingLanguage,creationTime,agentId,codingamer.u
 5,26.21,C++,1792921556082,6813223,7663028,kozuechan-AI,JP,170258007763179,
 5,26.19,C++,1722857332752,5548343,6140618,Di_Test,BG,125942221012008,
 5,26.03,C++,1720464190121,5526187,4073854,Buk.,FR,72577584677375,
-5,25.98,C++,1796378504093,6968409,3523247,alexcercos,ES,36269364412881,
 5,25.91,C++,1719337836650,5512788,2086201,mchl12,NL,50637883083035,
 5,25.83,C++,1719509536309,5515006,3819989,KawattaTaido,JP,54685703661094,
 5,25.83,C++,1719317749632,5508309,4054608,Rikus,AR,53571582931469,
@@ -999,3 +998,4 @@ league.divisionIndex,score,programmingLanguage,creationTime,agentId,codingamer.u
 1,3.77,C++,1719317840043,5508566,4601680,ArabianGoat,HU,,
 1,3.77,C++,1777404330173,6414188,6591668,RoiH.Clem,FR,,
 1,3.77,C++,1719318415152,5510580,6144582,mihhiael,JP,,
+1,3.77,C++,1719348860624,5512939,6145952,Caruboo,JP,,

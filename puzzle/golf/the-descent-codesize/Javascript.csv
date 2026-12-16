@@ -1,4 +1,4 @@
-score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=759|time=2026-12-14T20:08:09
+score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=761|time=2026-12-15T23:54:52
 100.0,51.0,Javascript,1790826170219,1193679,Icebox,DE,169325724689360,
 100.0,52.0,Javascript,1792410068415,154806,piwai,FR,1956863959967,
 100.0,52.0,Javascript,1793448817024,6900188,Punio,PL,170310621547435,
@@ -13,6 +13,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,54.0,Javascript,1784819131006,4966586,Rohydre,FR,,
 100.0,54.0,Javascript,1794416739161,3235897,Zylo,PL,25779784253696,
 100.0,54.0,Javascript,1796982456366,765200,FrancoisB,US,168501343683625,
+100.0,54.0,Javascript,1797367874627,7665109,Sparxie,US,170329061783897,
 100.0,55.0,Javascript,1692678027529,4047152,Willard21,US,53068420450889,
 100.0,55.0,Javascript,1719562995110,1675034,francois,FR,15464459859531,
 100.0,55.0,Javascript,1786610450135,3564009,Waffle3z,US,44751789808331,
@@ -333,6 +334,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,80.0,Javascript,1737295985126,3495297,Iwazaru,FR,,
 100.0,80.0,Javascript,1750320344104,5280474,Raton_,FR,145929104353156,
 100.0,80.0,Javascript,1773329759145,7167790,God_of_Fire,NP,,
+100.0,80.0,Javascript,1797356913865,5271888,yegor.gaidar,FR,167689948064796,
 100.0,81.0,Javascript,1680949776397,4592610,SiddharthShyniben,IN,74035242117015,
 100.0,81.0,Javascript,1681639705654,3502478,tachan,JP,,
 100.0,81.0,Javascript,1707751010528,4505639,Niwan,FR,116776763797947,
@@ -560,8 +562,8 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,696.0,Javascript,1680168510009,4598690,Daftbeat,MX,,
 100.0,696.0,Javascript,1680168510009,5417283,VossPlays,US,,
 100.0,696.0,Javascript,1680168590005,5413579,vic-147,PY,101445521184629,
-100.0,696.0,Javascript,1680168650003,5413789,Dhxl,PE,,
 100.0,696.0,Javascript,1680168650003,5413859,YakumoKoto,CN,,
+100.0,696.0,Javascript,1680168650003,5413789,Dhxl,PE,,
 100.0,696.0,Javascript,1680168690004,5413141,THORNJALEN,US,,
 100.0,696.0,Javascript,1680168830004,5409877,enkia,TR,,
 100.0,697.0,Javascript,1680168690004,2458448,GneX,FR,,

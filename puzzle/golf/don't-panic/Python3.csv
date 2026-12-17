@@ -1,4 +1,4 @@
-score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=5101|time=2026-12-16T14:57:31
+score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=5103|time=2026-12-17T10:39:44
 100.0,68.0,Python3,1796402945388,4438505,Eric_[EGU],FR,158681623409347,
 100.0,69.0,Python3,1790980347291,1193679,Icebox,DE,169325724689360,
 100.0,69.0,Python3,1797250673261,4618693,cedricdd,FR,85418008807758,
@@ -178,6 +178,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,158.0,Python3,1721031889332,5024020,natthaphon,TH,88701760307123,
 100.0,158.0,Python3,1724405998782,6233913,dennisli,RU,128194247598219,
 100.0,158.0,Python3,1745688201152,5796790,Careenium284,US,,
+100.0,158.0,Python3,1797462008645,5974101,obasi42,US,119792587946902,
 100.0,159.0,Python3,1457385441737,848017,t4g,RU,4070728666810,
 100.0,159.0,Python3,1539707784003,1954303,Freidrich,NO,12213509614148,
 100.0,159.0,Python3,1594286026197,1708981,Melir,FR,,
@@ -519,6 +520,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,176.0,Python3,1722325785907,5673422,aai1,JP,,
 100.0,176.0,Python3,1725876324451,1939310,MasterOfUnderscore,PT,81080588549660,
 100.0,176.0,Python3,1739188135895,6469784,anlu85,SE,,
+100.0,176.0,Python3,1797469836975,6526795,jeongwon,KR,,
 100.0,177.0,Python3,1476365845406,1501735,bernardlavilliers,FR,5631174858583,
 100.0,177.0,Python3,1501842305878,854169,Silmaen,FR,26099485782783,
 100.0,177.0,Python3,1552265604254,1542006,1764,FR,26008321503940,
@@ -997,5 +999,3 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,191.0,Python3,1613645407142,2829386,Shaq76,GB,52749040542647,
 100.0,191.0,Python3,1616421817378,4212146,Kzcoding,FR,59832600050666,
 100.0,191.0,Python3,1619883141579,3423700,Old-and-Grumpy,NL,64343869858960,
-100.0,191.0,Python3,1621627586517,1782005,AlexW,FR,47883185026219,
-100.0,191.0,Python3,1621706314246,1352572,niku-live,LT,4312917945933,

@@ -1,5 +1,5 @@
-league.divisionIndex,score,programmingLanguage,creationTime,agentId,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#multi|count=580|time=2026-12-18T10:08:30
-6,29.99,Python3,1795035324019,6905479,7682148,DomiKo-AI,PL,171083709300522,
+league.divisionIndex,score,programmingLanguage,creationTime,agentId,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#multi|count=579|time=2026-12-19T09:42:46
+6,29.86,Python3,1795035324019,6905479,7682148,DomiKo-AI,PL,171083709300522,
 5,27.15,Python3,1502113607358,1418344,1258533,MathJason,US,11184592715091,
 5,23.45,Python3,1796146292028,6943412,7691359,[NAS],SN,,
 5,21.36,Python3,1501091896207,1408529,1974975,Aimfall,FR,12929763848543,
@@ -300,7 +300,6 @@ league.divisionIndex,score,programmingLanguage,creationTime,agentId,codingamer.u
 2,10.42,Python3,1646413686328,4023565,4757698,pyz18,US,106699988509907,
 2,9.06,Python3,1524069980301,1777987,1466631,Akrib,FR,17971797700592,
 2,8.8,Python3,1517412628792,1643577,1040865,Hoffstader,PT,3998169927351,
-2,8.65,Python3,1501343158135,1411026,2075630,douglas_west,DE,54235881812181,
 2,8.43,Python3,1673959598363,4710177,5282918,Lukx,DE,,
 2,8.15,Python3,1544220139358,2154533,1826088,NicolasSR,FR,100179967225069,
 2,7.61,Python3,1730837604439,5615064,6346220,Mathetyp,DE,133308400775379,

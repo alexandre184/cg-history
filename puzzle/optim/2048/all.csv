@@ -1,4 +1,4 @@
-score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#optim|count=1000|time=2026-12-23T11:00:44
+score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#optim|count=1000|time=2026-12-24T11:00:59
 100.0,69058228.0,C++,1676764180152,2522090,MSmits,NL,17784428403916,
 100.0,69058228.0,C++,1771884508350,557990,Wazemo,PL,1724224108740,
 100.0,69058228.0,Java,1776500434384,1077559,PhOeNyX,FR,172139445803716,
@@ -59,6 +59,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,57872636.0,Javascript,1789745271830,5316779,IByton,DE,,
 100.0,57686080.0,C++,1796246968341,1425201,JamesPun,ZA,4426071280478,
 100.0,57363808.0,C++,1729528830426,1399619,yurp,UA,140347109791375,
+100.0,57213052.0,C++,1798034210518,7711535,dimaver,DE,,
 100.0,57212812.0,C++,1604143628304,351062,Neumann,FR,17173563008577,
 100.0,57208992.0,Rust,1797170543095,6526795,jeongwon,KR,,
 100.0,56942852.0,PHP,1712280142161,4618693,cedricdd,FR,85418008807758,
@@ -998,4 +999,3 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,56712.0,Python3,1729284490833,1470017,BeBopping,US,45275804889924,
 100.0,56640.0,Python3,1739790237045,6469784,anlu85,SE,,
 100.0,56608.0,Javascript,1615428179119,4180659,abrman,SK,74762185405103,
-100.0,56584.0,C#,1717787048107,4144615,juhakala,FI,,

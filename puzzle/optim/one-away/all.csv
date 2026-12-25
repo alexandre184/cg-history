@@ -1,4 +1,4 @@
-score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#optim|count=82|time=2026-12-24T11:00:59
+score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#optim|count=85|time=2026-12-25T11:12:03
 100.0,5904.0,C++,1797588806239,3235897,Zylo,PL,25779784253696,
 100.0,5904.0,C++,1797856118467,557990,Wazemo,PL,1724224108740,
 100.0,5903.0,C++,1797612083682,3526150,Miek93,SE,170428022328753,
@@ -14,6 +14,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,5845.0,Rust,1795106427189,3657937,elderlybeginner,PL,39723186977905,
 100.0,5839.0,C++,1796503891436,1425201,JamesPun,ZA,4426071280478,
 100.0,5818.0,C++,1794812818504,3903473,Konstant,PL,47882887732604,
+100.0,5812.0,Rust,1798147546497,7714645,Daughter,US,,
 100.0,5811.0,C++,1797339048743,3982709,lukasjapan,JP,51562467085693,
 100.0,5807.0,C++,1797590968997,7710615,,US,,
 100.0,5805.0,C++,1796967811064,3564009,Waffle3z,US,44751789808331,
@@ -52,6 +53,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,5689.0,C++,1795822057339,3305510,TBali,HU,163060222470260,
 100.0,5688.0,C++,1795380467377,3992550,foreign,FR,50980824286436,
 100.0,5688.0,C++,1795441591604,5722382,LuckyDuke,FR,126624721284405,
+100.0,5685.0,Python3,1798153820078,3376722,oolivierr,FR,80843720970807,
 100.0,5683.0,Python3,1797433134870,7705107,doubaoququ,SG,171880321738822,
 100.0,5681.0,C++,1794913635086,7666015,Srknml,TR,170940089971545,
 100.0,5649.0,Rust,1797512657203,973040,papyjo,FR,15696776172839,
@@ -81,3 +83,4 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 0.0,0.0,Python3,1795889406424,7697385,,IN,,
 0.0,0.0,Python3,1796652476910,7704651,,LK,,
 0.0,0.0,Python3,1797661257624,7711610,,ID,,
+0.0,0.0,Python3,1798193686601,7714883,,,,

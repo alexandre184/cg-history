@@ -1,4 +1,4 @@
-score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=33|time=2026-12-25T11:12:03
+score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=35|time=2026-12-26T10:41:22
 100.0,84.0,OCaml,1798047642336,7671791,Yizhi1026,US,170482469760113,
 100.0,84.0,OCaml,1798169625225,3526150,Miek93,SE,170428022328753,
 100.0,99.0,OCaml,1797945433280,1404934,tarriel,AU,168862123280873,
@@ -14,6 +14,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,272.0,OCaml,1779286826031,2874091,5DN1L,GB,170152964117686,
 100.0,298.0,OCaml,1700017399785,5796790,Careenium284,US,,
 100.0,299.0,OCaml,1690761606048,5192841,vip.delete,GB,142570160426091,
+100.0,331.0,OCaml,1798255846017,1134860,tomsi,DE,74726041936534,
 100.0,434.0,OCaml,1794573440444,199887,Sanpas,FR,130219488482419,
 100.0,458.0,OCaml,1795749720255,4591900,4yuub,BE,171373503417200,
 100.0,459.0,OCaml,1798015180020,7712731,davidemariotti_dev,IT,172198449089605,
@@ -32,3 +33,4 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,1265.0,OCaml,1794419088002,7679945,yzavoloka,UA,170782006497773,
 100.0,1397.0,OCaml,1757426968312,1640013,Kapanion,GE,61714729889864,
 100.0,1503.0,OCaml,1683654428096,5485414,PlaSTyx,FR,,
+100.0,29994.0,OCaml,1798247480321,7628637,ArturBieniek,PL,170377704596339,

@@ -1,4 +1,4 @@
-score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=54|time=2026-12-25T11:12:03
+score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#golf|count=56|time=2026-12-26T10:41:22
 100.0,67.0,Haskell,1798000566006,7671791,Yizhi1026,US,170482469760113,
 100.0,70.0,Haskell,1798008805337,3526150,Miek93,SE,170428022328753,
 100.0,71.0,Haskell,1794446947158,3235897,Zylo,PL,25779784253696,
@@ -8,6 +8,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,74.0,Haskell,1691760971362,2928146,LolCat,MU,22538133010433,
 100.0,75.0,Haskell,1680958199113,3354337,Westicles,CX,79146641399080,
 100.0,75.0,Haskell,1790857822297,1193679,Icebox,DE,169325724689360,
+100.0,87.0,Haskell,1798206218222,1611699,EpiFlop,FR,15684668176220,
 100.0,94.0,Haskell,1728416133494,6132028,NicknamedTwice,GB,136778820182751,
 100.0,95.0,Haskell,1794996525447,6717829,Lv0Sys,PL,147247405181579,
 100.0,96.0,Haskell,1685954301738,5135323,__yel__p,FR,92869880984408,
@@ -53,3 +54,4 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,282.0,Haskell,1795419570386,6095592,ZanakaJeanPaul,MG,153403644406506,
 100.0,375.0,Haskell,1796383699727,1270864,Yli_ia,FR,161185146871120,
 100.0,985.0,Haskell,1794418465827,7679945,yzavoloka,UA,170782006497773,
+0.0,67.0,Haskell,1798220179001,7628637,ArturBieniek,PL,170377704596339,

@@ -1,8 +1,7 @@
-league.divisionIndex,score,programmingLanguage,creationTime,agentId,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#multi|count=7|time=2026-12-25T11:12:03
-0,3.89,Python3,1797421078224,7018132,7705107,doubaoququ,SG,171880321738822,
-0,-4.79,Python3,1798118713105,7038086,7714449,qa_research_b_9137,IN,,
-0,-4.85,Python3,1798118712564,7038085,7713759,qa_research_9137,IN,,
-0,-11.94,Python3,1797612003478,7021905,7711407,,,,
-0,-12.06,Python3,1797942548561,7032954,7713024,CG-A-20261222,US,,
-0,-12.21,Python3,1797788221179,7026151,7711366,cgtesta05,US,172139286456248,
-0,-12.4,Python3,1798027436239,7035208,7713416,,,,
+league.divisionIndex,score,programmingLanguage,creationTime,agentId,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#multi|count=6|time=2026-12-26T10:41:22
+0,-6.02,Python3,1798118713105,7038086,7714449,qa_research_b_9137,IN,,
+0,-6.09,Python3,1798118712564,7038085,7713759,qa_research_9137,IN,,
+0,-12.25,Python3,1797942548561,7032954,7713024,CG-A-20261222,US,,
+0,-12.26,Python3,1797788221179,7026151,7711366,cgtesta05,US,172139286456248,
+0,-12.3,Python3,1797612003478,7021905,7711407,,,,
+0,-12.44,Python3,1798027436239,7035208,7713416,,,,

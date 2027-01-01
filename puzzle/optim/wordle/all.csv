@@ -1,4 +1,4 @@
-score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#optim|count=1000|time=2026-12-31T11:42:50
+score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#optim|count=1000|time=2027-01-01T11:56:07
 100.0,153.0,C++,1795318372491,557990,Wazemo,PL,1724224108740,
 100.0,153.0,C++,1795623789446,3235897,Zylo,PL,25779784253696,
 100.0,153.0,C++,1797672644329,3526150,Miek93,SE,170428022328753,
@@ -111,6 +111,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,168.0,C++,1797446431716,7665109,Sparxie,US,170329061783897,
 100.0,168.0,Rust,1798051841672,4532723,mikdiet,PL,71908708320542,
 100.0,168.0,C++,1798479035354,7712731,davidemariotti_dev,IT,172198449089605,
+100.0,168.0,C++,1798728585848,7717391,JRIntelligenceConsulting,SE,,
 100.0,169.0,C++,1717678436335,1840946,zazaboon,JP,13380112545351,
 100.0,169.0,Python3,1721941394932,4081634,Wontonimo,CA,54970169109216,
 100.0,169.0,Rust,1726614291242,6039035,maxlvlnerd,US,124710446604307,
@@ -192,6 +193,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,174.0,Python3,1754291771844,6743512,ArthurVorteX,FR,147482268750157,
 100.0,174.0,C#,1774283330219,2492098,CastorMou,FR,,
 100.0,174.0,C++,1793293162122,1152991,xoposhiy,DE,117261083571823,
+100.0,174.0,C++,1798751185753,2006324,Oussama_Siharde,FR,131921206315534,
 100.0,175.0,C#,1680438051138,1500515,eulerscheZahl,DE,43135502422075,
 100.0,175.0,C++,1691047377988,972894,resty-daze,CN,4833160251412,
 100.0,175.0,Rust,1695461627698,1565304,Anxiko,ES,69439461718894,
@@ -997,5 +999,3 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,256.0,Python3,1736627351173,5515062,jmouaike,FR,107095180720813,
 100.0,257.0,Javascript,1685096132252,5521218,,LK,,
 100.0,257.0,Python3,1755598114126,3478374,DarkInfern010,FR,101845183074164,
-100.0,258.0,TypeScript,1702770564887,3922753,deuwii,FR,115375120201967,
-100.0,260.0,Java,1684784972546,5317433,Photios,CH,,

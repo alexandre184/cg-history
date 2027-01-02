@@ -1,4 +1,4 @@
-score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#optim|count=1000|time=2027-01-01T11:56:07
+score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#optim|count=1000|time=2027-01-02T10:57:01
 100.0,1480020.0,Python3,1795821098238,7682148,DomiKo-AI,PL,171083709300522,
 100.0,1256860.0,Python3,1797678345653,1169499,naab,FR,21217854473439,
 100.0,742410.0,Python3,1775675576043,3903473,Konstant,PL,47882887732604,
@@ -151,6 +151,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,96290.0,Python3,1751525581687,6723732,liabilitycoder,IN,,
 100.0,96180.0,Python3,1533123408206,1894833,Rimailleur,FR,15313478065891,
 100.0,94920.0,Python3,1705153606715,3664322,cclaude42,FR,75899369879616,
+100.0,94720.0,Python3,1798812651478,7717499,LexusWoow,FR,172492825698625,
 100.0,92730.0,Python3,1602164880445,1693448,KoenduBuf,NL,65025161404567,
 100.0,92680.0,Python3,1722714003232,2110492,ben.maximov,BG,124569684795174,
 100.0,92090.0,Python3,1607989814816,3774010,Presac,DK,43644622174508,
@@ -998,4 +999,3 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,60040.0,Python3,1771109689326,7077701,codes4food,US,,
 100.0,60030.0,Python3,1751832567578,4701265,Thananz,FR,,
 100.0,60020.0,Python3,1677794986225,5366879,Metastasiz,PL,,
-100.0,60010.0,Python3,1711716667796,1687534,Drizzt_Drone38,FR,,

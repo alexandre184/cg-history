@@ -1,4 +1,4 @@
-score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#optim|count=1000|time=2027-01-01T11:56:07
+score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,codingamer.countryId,codingamer.avatar,#optim|count=1000|time=2027-01-02T10:57:01
 100.0,153.0,C++,1795318372491,557990,Wazemo,PL,1724224108740,
 100.0,153.0,C++,1795623789446,3235897,Zylo,PL,25779784253696,
 100.0,153.0,C++,1797672644329,3526150,Miek93,SE,170428022328753,
@@ -208,6 +208,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,175.0,C,1765492848665,3314335,Snailbot,SE,,
 100.0,175.0,C++,1783068392731,1243354,tabasavr,SG,59202364608114,
 100.0,175.0,C++,1796668356048,7689491,Noorinaru,JO,,
+100.0,175.0,Rust,1798833234434,3305510,TBali,HU,163060222470260,
 100.0,176.0,Python3,1682210466637,1841051,0xbeefed,GB,17119043174583,
 100.0,176.0,TypeScript,1687986033715,5500874,Maan511,DK,,
 100.0,176.0,Python3,1692302816470,1869363,Ruukas,DK,111916164193936,
@@ -303,6 +304,7 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,180.0,C++,1774470789195,2581440,Shadow25,CA,,
 100.0,180.0,C#,1778095262038,1544445,Jinxey,PL,106514347577813,
 100.0,180.0,Python3,1795437716678,3404393,FiraS_Sama,FR,30977668369463,
+100.0,180.0,Python3,1798818459697,7717719,danixo,FR,,
 100.0,181.0,Python3,1685104700547,3809274,PB1,RU,,
 100.0,181.0,TypeScript,1692380373315,3559724,dan_the_bloke,GB,,
 100.0,181.0,C#,1700938158033,5751040,palio,SK,,
@@ -815,7 +817,6 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,217.0,Python3,1683299377564,5451895,TomasT,NL,103995642669379,
 100.0,217.0,Python3,1683619947361,5153421,pere-mission,FR,,
 100.0,217.0,Javascript,1687017538135,4801202,Eoweirin,FR,80484068505136,
-100.0,217.0,Python3,1689109698725,4726885,Boooooooo,FR,,
 100.0,217.0,Python3,1689858994795,5454696,kasperab,SE,103394468959099,
 100.0,217.0,Haskell,1693558995390,512097,Stilgart,FR,69893904259383,
 100.0,217.0,Python3,1709650612820,3380406,pymouss,FR,,
@@ -998,4 +999,3 @@ score,criteriaScore,programmingLanguage,creationTime,codingamer.userId,pseudo,co
 100.0,256.0,Python3,1736331971674,4533546,lloic,FR,,
 100.0,256.0,Python3,1736627351173,5515062,jmouaike,FR,107095180720813,
 100.0,257.0,Javascript,1685096132252,5521218,,LK,,
-100.0,257.0,Python3,1755598114126,3478374,DarkInfern010,FR,101845183074164,
